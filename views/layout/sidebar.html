@@ -1,0 +1,11 @@
+<div class="col-md-2 p-0 sidebar">
+    <div class="text-center py-4">
+        <i class="fas fa-motorcycle fa-3x text-white"></i>
+        <h5 class="text-white mt-2">Motorist System</h5>
+    </div>
+    <a href="/admin/index.php" class="{% if active_page == "dashboard" %}active{% endif %}"><i class="fas fa-dashboard me-2"></i> Dashboard</a>
+    <a href="/admin/add_motorist.php" class="{% if active_page == "add_motorist" %}active{% endif %}"><i class="fas fa-user-plus me-2"></i> Add Motorist</a>
+    <a href="/admin/add_motorbike.php" class="{% if active_page == "add_motorbike" %}active{% endif %}"><i class="fas fa-plus-circle me-2"></i> Add Motorbike</a>
+    <a href="/admin/view_motorists.php" class="{% if active_page == "view_motorists" %}active{% endif %}"><i class="fas fa-users me-2"></i> View All</a>
+    <a href="/admin/logout.php"><i class="fas fa-sign-out-alt me-2"></i> Logout</a>
+</div>
